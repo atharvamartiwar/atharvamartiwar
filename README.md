@@ -21,8 +21,8 @@ I'm a data and AI engineer who likes to work close to the people who use what I 
 ## My path
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/timeline-light.svg">
-  <img alt="Career timeline: NIT Rourkela 2020 to 2024, Celebal Technologies 2023, ZS Associates from 2024 to now, UT Austin 2024 to 2025, Deakin University 2025 to 2026" src="https://atharvamartiwar.github.io/assets/timeline-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/timeline-light.svg?v=2">
+  <img alt="Career timeline: NIT Rourkela 2020 to 2024, ZS Associates from 2024 to now, UT Austin 2024 to 2025, Deakin University 2025 to 2026" src="https://atharvamartiwar.github.io/assets/timeline-dark.svg?v=2" width="100%">
 </picture>
 
 I completed both postgraduate programmes while working at ZS.
@@ -40,31 +40,6 @@ January 2024 to present, Pune
 May to July 2023
 
 - Took a machine learning project from data collection to a working web app, as part of a team
-
-## Pharma and biotech domain
-
-Behind every row of clinical data there is a patient, so I learn what the data means before I build on it.
-
-<p>
-<a href="https://atharvamartiwar.github.io/#domain">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/domain-light.svg">
-    <img alt="A clinical trial through its data: plan, run with a CTMS, assure with a QMS, standardise in SDTM, analyse in ADaM, preserve in an archive" src="https://atharvamartiwar.github.io/assets/domain-dark.svg" width="100%">
-  </picture>
-</a>
-</p>
-
-| Area | My experience |
-|---|---|
-| **Clinical trials** | Country, site, trial and investigator data for trial planning |
-| **Clinical trial management (CTMS)** | Worked with it as a source system: brought trial operations data into new platforms |
-| **Quality management (QMS)** | Worked with it as a source system: brought quality records and documents into new platforms |
-| **Clinical data standards** | CDISC SDTM for study data and ADaM for analysis, used in pipeline design |
-| **Trust and control** | Data lineage, governed access, audit trails, human review of AI output |
-
-[Walk through a trial, stage by stage](https://atharvamartiwar.github.io/#domain)
-
-**Beyond pharma:** learning the domain first, tracing the data and keeping people in control matter in any field where a wrong answer has consequences.
 
 ## Education
 
@@ -119,6 +94,31 @@ Some heart rhythms are so rare that models see too few examples to learn them. I
 </td>
 </tr>
 </table>
+
+## Pharma and biotech domain
+
+Behind every row of clinical data there is a patient, so I learn what the data means before I build on it.
+
+<p>
+<a href="https://atharvamartiwar.github.io/#domain">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/domain-light.svg">
+    <img alt="A clinical trial through its data: plan, run with a CTMS, assure with a QMS, standardise in SDTM, analyse in ADaM, preserve in an archive" src="https://atharvamartiwar.github.io/assets/domain-dark.svg" width="100%">
+  </picture>
+</a>
+</p>
+
+| Area | My experience |
+|---|---|
+| **Clinical trials** | Country, site, trial and investigator data for trial planning |
+| **Clinical trial management (CTMS)** | Worked with it as a source system: brought trial operations data into new platforms |
+| **Quality management (QMS)** | Worked with it as a source system: brought quality records and documents into new platforms |
+| **Clinical data standards** | CDISC SDTM for study data and ADaM for analysis, used in pipeline design |
+| **Trust and control** | Data lineage, governed access, audit trails, human review of AI output |
+
+[Walk through a trial, stage by stage](https://atharvamartiwar.github.io/#domain)
+
+**Beyond pharma:** learning the domain first, tracing the data and keeping people in control matter in any field where a wrong answer has consequences.
 
 ## What I work with
 
