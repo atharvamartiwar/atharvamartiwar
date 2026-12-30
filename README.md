@@ -73,6 +73,24 @@ Behind every row of clinical data there is a patient, so I learn what the data m
 | **PGP, AI and Machine Learning** | UT Austin McCombs<br>GPA 4.18 | 2024–25 |
 | **B.Tech., Electronics and Electrical Engineering** | NIT Rourkela | 2020–24 |
 
+## Research
+
+**Arrhythmia classification with GAN-generated ECG signals**<br>
+B.Tech. research project, NIT Rourkela, November 2023. Supervised by Prof. Dipti Patra
+
+<p>
+<a href="https://atharvamartiwar.github.io/#research">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/research-light.svg">
+    <img alt="Real and GAN-generated heartbeats train three neural networks that sort beats into five types" src="https://atharvamartiwar.github.io/assets/research-dark.svg" width="100%">
+  </picture>
+</a>
+</p>
+
+Some heart rhythms are so rare that models see too few examples to learn them. I used a GAN to generate extra heartbeats for the rarest types, then compared three deep learning models in PyTorch. The best, a CNN with BiLSTM, reached **99.3% validation accuracy**.
+
+[See how it works](https://atharvamartiwar.github.io/#research) or [read the full paper](https://atharvamartiwar.github.io/research/arrhythmia-classification-gan-ecg.pdf)
+
 ## Achievements and certifications
 
 <table>
@@ -106,7 +124,7 @@ Behind every row of clinical data there is a patient, so I learn what the data m
 | Area | Tools and skills |
 |---|---|
 | **Languages** | Python, SQL, PySpark, TypeScript |
-| **AI** | LLM APIs, retrieval (RAG), agents, MCP, evaluation, machine learning |
+| **AI** | LLM APIs, retrieval (RAG), agents, MCP, evaluation, machine learning, PyTorch |
 | **Data and cloud** | Databricks, Spark, Azure, AWS, PostgreSQL |
 | **Building and shipping** | FastAPI, React, Docker, GitLab CI/CD |
 | **Clinical data** | CDISC SDTM and ADaM, data harmonisation |
