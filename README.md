@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://atharvamartiwar.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/pill-portfolio-light.svg"><img alt="Portfolio" src="https://atharvamartiwar.github.io/assets/pill-portfolio-dark.svg" height="38"></picture></a>
+  <a href="https://drive.google.com/file/d/1xfAHaD2c1P3yvBcl9i-ilBCCGiNNmRIN/view?usp=sharing"><picture><source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/pill-resume-light.svg"><img alt="Resume" src="https://atharvamartiwar.github.io/assets/pill-resume-dark.svg" height="38"></picture></a>
   <a href="https://www.linkedin.com/in/atharva-martiwar-b9065a227/"><picture><source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/pill-linkedin-light.svg"><img alt="LinkedIn" src="https://atharvamartiwar.github.io/assets/pill-linkedin-dark.svg" height="38"></picture></a>
   <a href="https://wa.me/919579994675?s=t"><picture><source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/pill-whatsapp-light.svg"><img alt="WhatsApp" src="https://atharvamartiwar.github.io/assets/pill-whatsapp-dark.svg" height="38"></picture></a>
   <a href="https://www.kaggle.com/atharvamartiwar"><picture><source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/pill-kaggle-light.svg"><img alt="Kaggle" src="https://atharvamartiwar.github.io/assets/pill-kaggle-dark.svg" height="38"></picture></a>
