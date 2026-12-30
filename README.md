@@ -53,11 +53,11 @@ Behind every row of clinical data there is a patient, so I learn what the data m
 </a>
 </p>
 
-| Area | What I know |
+| Area | My experience |
 |---|---|
-| **Clinical trials** | Hands-on with country, site, trial and investigator data for trial planning |
-| **Clinical trial management (CTMS)** | Familiar with how it tracks sites, enrolment, visits and milestones |
-| **Quality management (QMS)** | Familiar with deviations, audits, corrective actions and procedures |
+| **Clinical trials** | Country, site, trial and investigator data for trial planning |
+| **Clinical trial management (CTMS)** | Worked with it as a source system: brought trial operations data into new platforms |
+| **Quality management (QMS)** | Worked with it as a source system: brought quality records and documents into new platforms |
 | **Clinical data standards** | CDISC SDTM for study data and ADaM for analysis, used in pipeline design |
 | **Trust and control** | Data lineage, governed access, audit trails, human review of AI output |
 
