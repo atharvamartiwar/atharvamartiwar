@@ -15,7 +15,7 @@
   <a href="https://leetcode.com/legolas12/"><picture><source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/pill-leetcode-light.svg"><img alt="LeetCode" src="https://atharvamartiwar.github.io/assets/pill-leetcode-dark.svg" height="38"></picture></a>
 </p>
 
-I'm a data and AI engineer who likes to work close to the people who use what I build. Mathematics and statistics were my first love, electrical engineering taught me to think in systems, and today I help pharma teams turn complicated data into something they can trust.
+I'm a data and AI engineer who likes to work close to the people who use what I build. Mathematics and statistics were my first love, electrical engineering taught me to think in systems, and today I help pharma R&D teams turn complicated clinical data into something they can trust.
 
 ## My path
 
@@ -39,6 +39,29 @@ January 2024 to present, Pune
 May to July 2023
 
 - Took a machine learning project from data collection to a working web app, as part of a team
+
+## Pharma and biotech domain
+
+Behind every row of clinical data there is a patient, so I learn what the data means before I build on it.
+
+<p>
+<a href="https://atharvamartiwar.github.io/#domain">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/domain-light.svg">
+    <img alt="A clinical trial through its data: plan, run with a CTMS, assure with a QMS, standardise in SDTM, analyse in ADaM, preserve in an archive" src="https://atharvamartiwar.github.io/assets/domain-dark.svg" width="100%">
+  </picture>
+</a>
+</p>
+
+| Area | What I work with |
+|---|---|
+| **Clinical trials** | Country, site, trial and investigator data for trial planning |
+| **Clinical trial management (CTMS)** | The operational record: sites, enrolment, visits and milestones |
+| **Quality management (QMS)** | Deviations, audits, corrective actions and procedures |
+| **Clinical data standards** | CDISC SDTM for study data, ADaM for analysis |
+| **Trust and compliance** | Data lineage, governed access, audit trails, human review of AI output |
+
+[Walk through a trial, stage by stage](https://atharvamartiwar.github.io/#domain)
 
 ## Education
 
@@ -84,6 +107,7 @@ May to July 2023
 | **AI** | LLM APIs, retrieval (RAG), agents, MCP, evaluation, machine learning |
 | **Data and cloud** | Databricks, Spark, Azure, AWS, PostgreSQL |
 | **Building and shipping** | FastAPI, React, Docker, GitLab CI/CD |
+| **Clinical data** | CDISC SDTM and ADaM, CTMS and QMS records, data harmonisation |
 | **With clients** | Requirements, rapid prototyping, clear communication |
 
 <details>
