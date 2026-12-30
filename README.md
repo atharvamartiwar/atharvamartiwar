@@ -1,7 +1,7 @@
 <a href="https://atharvamartiwar.github.io">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/hero-light.svg">
-    <img alt="Atharva Martiwar, forward deployed AI engineer in pharma R&D. Turning messy client problems into working AI systems." src="https://atharvamartiwar.github.io/assets/hero-dark.svg" width="100%">
+    <img alt="Atharva Martiwar, forward deployed AI engineer. Turning messy client problems into working AI systems." src="https://atharvamartiwar.github.io/assets/hero-dark.svg" width="100%">
   </picture>
 </a>
 
@@ -15,7 +15,7 @@
   <a href="https://leetcode.com/legolas12/"><picture><source media="(prefers-color-scheme: light)" srcset="https://atharvamartiwar.github.io/assets/pill-leetcode-light.svg"><img alt="LeetCode" src="https://atharvamartiwar.github.io/assets/pill-leetcode-dark.svg" height="38"></picture></a>
 </p>
 
-I'm a data and AI engineer who likes to work close to the people who use what I build. Mathematics and statistics were my first love, electrical engineering taught me to think in systems, and today I help pharma R&D teams turn complicated clinical data into something they can trust.
+I'm a data and AI engineer who likes to work close to the people who use what I build. Mathematics and statistics were my first love, electrical engineering taught me to think in systems, and today I help teams turn complicated data into something they can trust. My experience so far is in pharma and biotech, and I'm open to other fields.
 
 ## My path
 
@@ -53,15 +53,17 @@ Behind every row of clinical data there is a patient, so I learn what the data m
 </a>
 </p>
 
-| Area | What I work with |
+| Area | What I know |
 |---|---|
-| **Clinical trials** | Country, site, trial and investigator data for trial planning |
-| **Clinical trial management (CTMS)** | The operational record: sites, enrolment, visits and milestones |
-| **Quality management (QMS)** | Deviations, audits, corrective actions and procedures |
-| **Clinical data standards** | CDISC SDTM for study data, ADaM for analysis |
-| **Trust and compliance** | Data lineage, governed access, audit trails, human review of AI output |
+| **Clinical trials** | Hands-on with country, site, trial and investigator data for trial planning |
+| **Clinical trial management (CTMS)** | Familiar with how it tracks sites, enrolment, visits and milestones |
+| **Quality management (QMS)** | Familiar with deviations, audits, corrective actions and procedures |
+| **Clinical data standards** | CDISC SDTM for study data and ADaM for analysis, used in pipeline design |
+| **Trust and control** | Data lineage, governed access, audit trails, human review of AI output |
 
 [Walk through a trial, stage by stage](https://atharvamartiwar.github.io/#domain)
+
+**Beyond pharma:** learning the domain first, tracing the data and keeping people in control matter in any field where a wrong answer has consequences.
 
 ## Education
 
@@ -107,7 +109,7 @@ Behind every row of clinical data there is a patient, so I learn what the data m
 | **AI** | LLM APIs, retrieval (RAG), agents, MCP, evaluation, machine learning |
 | **Data and cloud** | Databricks, Spark, Azure, AWS, PostgreSQL |
 | **Building and shipping** | FastAPI, React, Docker, GitLab CI/CD |
-| **Clinical data** | CDISC SDTM and ADaM, CTMS and QMS records, data harmonisation |
+| **Clinical data** | CDISC SDTM and ADaM, data harmonisation |
 | **With clients** | Requirements, rapid prototyping, clear communication |
 
 <details>
